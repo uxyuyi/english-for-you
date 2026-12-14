@@ -1,0 +1,7 @@
+# Solo la app se publica en Vercel; lo demas queda en el repositorio
+contexto
+data
+build-data.py
+test-matcher.js
+iniciar.bat
+README.md
