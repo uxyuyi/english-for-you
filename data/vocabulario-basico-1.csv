@@ -1,0 +1,201 @@
+id,nivel,palabra,tipo,traduccion,tercera_persona,pasado,participio,gerundio
+1,Básico 1,work,verbo,trabajar,works,worked,worked,working
+2,Básico 1,go,verbo,ir,goes,went,gone,going
+3,Básico 1,come,verbo,venir,comes,came,come,coming
+4,Básico 1,have,verbo,tener,has,had,had,having
+5,Básico 1,be,verbo,ser / estar,is,was / were,been,being
+6,Básico 1,do,verbo,hacer,does,did,done,doing
+7,Básico 1,make,verbo,hacer / fabricar,makes,made,made,making
+8,Básico 1,get,verbo,obtener / conseguir,gets,got,gotten,getting
+9,Básico 1,give,verbo,dar,gives,gave,given,giving
+10,Básico 1,take,verbo,tomar / llevar,takes,took,taken,taking
+11,Básico 1,send,verbo,enviar,sends,sent,sent,sending
+12,Básico 1,read,verbo,leer,reads,read,read,reading
+13,Básico 1,write,verbo,escribir,writes,wrote,written,writing
+14,Básico 1,call,verbo,llamar,calls,called,called,calling
+15,Básico 1,meet,verbo,reunirse / conocer,meets,met,met,meeting
+16,Básico 1,talk,verbo,hablar / conversar,talks,talked,talked,talking
+17,Básico 1,speak,verbo,hablar,speaks,spoke,spoken,speaking
+18,Básico 1,listen,verbo,escuchar,listens,listened,listened,listening
+19,Básico 1,ask,verbo,preguntar / pedir,asks,asked,asked,asking
+20,Básico 1,answer,verbo,responder,answers,answered,answered,answering
+21,Básico 1,help,verbo,ayudar,helps,helped,helped,helping
+22,Básico 1,need,verbo,necesitar,needs,needed,needed,needing
+23,Básico 1,want,verbo,querer,wants,wanted,wanted,wanting
+24,Básico 1,know,verbo,saber / conocer,knows,knew,known,knowing
+25,Básico 1,think,verbo,pensar,thinks,thought,thought,thinking
+26,Básico 1,see,verbo,ver,sees,saw,seen,seeing
+27,Básico 1,look,verbo,mirar,looks,looked,looked,looking
+28,Básico 1,start,verbo,empezar,starts,started,started,starting
+29,Básico 1,finish,verbo,terminar,finishes,finished,finished,finishing
+30,Básico 1,open,verbo,abrir,opens,opened,opened,opening
+31,Básico 1,close,verbo,cerrar,closes,closed,closed,closing
+32,Básico 1,use,verbo,usar,uses,used,used,using
+33,Básico 1,find,verbo,encontrar,finds,found,found,finding
+34,Básico 1,buy,verbo,comprar,buys,bought,bought,buying
+35,Básico 1,sell,verbo,vender,sells,sold,sold,selling
+36,Básico 1,pay,verbo,pagar,pays,paid,paid,paying
+37,Básico 1,learn,verbo,aprender,learns,learned,learned,learning
+38,Básico 1,try,verbo,intentar / probar,tries,tried,tried,trying
+39,Básico 1,wait,verbo,esperar,waits,waited,waited,waiting
+40,Básico 1,say,verbo,decir,says,said,said,saying
+41,Básico 1,tell,verbo,decir / contar,tells,told,told,telling
+42,Básico 1,like,verbo,gustar,likes,liked,liked,liking
+43,Básico 1,live,verbo,vivir,lives,lived,lived,living
+44,Básico 1,eat,verbo,comer,eats,ate,eaten,eating
+45,Básico 1,drink,verbo,beber,drinks,drank,drunk,drinking
+46,Básico 1,sit,verbo,sentarse,sits,sat,sat,sitting
+47,Básico 1,stand,verbo,estar de pie,stands,stood,stood,standing
+48,Básico 1,walk,verbo,caminar,walks,walked,walked,walking
+49,Básico 1,drive,verbo,conducir,drives,drove,driven,driving
+50,Básico 1,leave,verbo,salir / dejar,leaves,left,left,leaving
+51,Básico 1,arrive,verbo,llegar,arrives,arrived,arrived,arriving
+52,Básico 1,stay,verbo,quedarse,stays,stayed,stayed,staying
+53,Básico 1,sleep,verbo,dormir,sleeps,slept,slept,sleeping
+54,Básico 1,understand,verbo,entender,understands,understood,understood,understanding
+55,Básico 1,repeat,verbo,repetir,repeats,repeated,repeated,repeating
+56,Básico 1,spell,verbo,deletrear,spells,spelled,spelled,spelling
+57,Básico 1,print,verbo,imprimir,prints,printed,printed,printing
+58,Básico 1,type,verbo,escribir en teclado,types,typed,typed,typing
+59,Básico 1,click,verbo,hacer clic,clicks,clicked,clicked,clicking
+60,Básico 1,save,verbo,guardar,saves,saved,saved,saving
+61,Básico 1,job,sustantivo,trabajo / empleo,,,,
+62,Básico 1,office,sustantivo,oficina,,,,
+63,Básico 1,company,sustantivo,empresa,,,,
+64,Básico 1,team,sustantivo,equipo,,,,
+65,Básico 1,boss,sustantivo,jefe,,,,
+66,Básico 1,manager,sustantivo,gerente,,,,
+67,Básico 1,coworker,sustantivo,compañero de trabajo,,,,
+68,Básico 1,client,sustantivo,cliente,,,,
+69,Básico 1,customer,sustantivo,cliente (comprador),,,,
+70,Básico 1,meeting,sustantivo,reunión,,,,
+71,Básico 1,email,sustantivo,correo electrónico,,,,
+72,Básico 1,phone,sustantivo,teléfono,,,,
+73,Básico 1,computer,sustantivo,computador,,,,
+74,Básico 1,laptop,sustantivo,portátil,,,,
+75,Básico 1,desk,sustantivo,escritorio,,,,
+76,Básico 1,chair,sustantivo,silla,,,,
+77,Básico 1,door,sustantivo,puerta,,,,
+78,Básico 1,room,sustantivo,sala / habitación,,,,
+79,Básico 1,building,sustantivo,edificio,,,,
+80,Básico 1,floor,sustantivo,piso,,,,
+81,Básico 1,elevator,sustantivo,ascensor,,,,
+82,Básico 1,lunch,sustantivo,almuerzo,,,,
+83,Básico 1,coffee,sustantivo,café,,,,
+84,Básico 1,break,sustantivo,descanso / pausa,,,,
+85,Básico 1,day,sustantivo,día,,,,
+86,Básico 1,week,sustantivo,semana,,,,
+87,Básico 1,weekend,sustantivo,fin de semana,,,,
+88,Básico 1,month,sustantivo,mes,,,,
+89,Básico 1,year,sustantivo,año,,,,
+90,Básico 1,morning,sustantivo,mañana,,,,
+91,Básico 1,afternoon,sustantivo,tarde,,,,
+92,Básico 1,evening,sustantivo,noche (temprano),,,,
+93,Básico 1,night,sustantivo,noche,,,,
+94,Básico 1,hour,sustantivo,hora,,,,
+95,Básico 1,minute,sustantivo,minuto,,,,
+96,Básico 1,time,sustantivo,tiempo / hora,,,,
+97,Básico 1,money,sustantivo,dinero,,,,
+98,Básico 1,price,sustantivo,precio,,,,
+99,Básico 1,name,sustantivo,nombre,,,,
+100,Básico 1,number,sustantivo,número,,,,
+101,Básico 1,address,sustantivo,dirección,,,,
+102,Básico 1,city,sustantivo,ciudad,,,,
+103,Básico 1,country,sustantivo,país,,,,
+104,Básico 1,car,sustantivo,carro,,,,
+105,Básico 1,bus,sustantivo,bus,,,,
+106,Básico 1,people,sustantivo,gente / personas,,,,
+107,Básico 1,person,sustantivo,persona,,,,
+108,Básico 1,friend,sustantivo,amigo,,,,
+109,Básico 1,family,sustantivo,familia,,,,
+110,Básico 1,home,sustantivo,casa / hogar,,,,
+111,Básico 1,word,sustantivo,palabra,,,,
+112,Básico 1,question,sustantivo,pregunta,,,,
+113,Básico 1,problem,sustantivo,problema,,,,
+114,Básico 1,idea,sustantivo,idea,,,,
+115,Básico 1,paper,sustantivo,papel,,,,
+116,Básico 1,pen,sustantivo,bolígrafo,,,,
+117,Básico 1,book,sustantivo,libro,,,,
+118,Básico 1,table,sustantivo,mesa,,,,
+119,Básico 1,water,sustantivo,agua,,,,
+120,Básico 1,food,sustantivo,comida,,,,
+121,Básico 1,message,sustantivo,mensaje,,,,
+122,Básico 1,password,sustantivo,contraseña,,,,
+123,Básico 1,screen,sustantivo,pantalla,,,,
+124,Básico 1,keyboard,sustantivo,teclado,,,,
+125,Básico 1,mouse,sustantivo,mouse / ratón,,,,
+126,Básico 1,file,sustantivo,archivo,,,,
+127,Básico 1,document,sustantivo,documento,,,,
+128,Básico 1,page,sustantivo,página,,,,
+129,Básico 1,list,sustantivo,lista,,,,
+130,Básico 1,worker,sustantivo,trabajador,,,,
+131,Básico 1,holiday,sustantivo,día festivo,,,,
+132,Básico 1,Monday,sustantivo,lunes,,,,
+133,Básico 1,Tuesday,sustantivo,martes,,,,
+134,Básico 1,Wednesday,sustantivo,miércoles,,,,
+135,Básico 1,Thursday,sustantivo,jueves,,,,
+136,Básico 1,Friday,sustantivo,viernes,,,,
+137,Básico 1,Saturday,sustantivo,sábado,,,,
+138,Básico 1,Sunday,sustantivo,domingo,,,,
+139,Básico 1,good,adjetivo,bueno,,,,
+140,Básico 1,bad,adjetivo,malo,,,,
+141,Básico 1,new,adjetivo,nuevo,,,,
+142,Básico 1,old,adjetivo,viejo / antiguo,,,,
+143,Básico 1,big,adjetivo,grande,,,,
+144,Básico 1,small,adjetivo,pequeño,,,,
+145,Básico 1,easy,adjetivo,fácil,,,,
+146,Básico 1,hard,adjetivo,difícil / duro,,,,
+147,Básico 1,fast,adjetivo,rápido,,,,
+148,Básico 1,slow,adjetivo,lento,,,,
+149,Básico 1,early,adjetivo,temprano,,,,
+150,Básico 1,late,adjetivo,tarde,,,,
+151,Básico 1,busy,adjetivo,ocupado,,,,
+152,Básico 1,free,adjetivo,libre / gratis,,,,
+153,Básico 1,ready,adjetivo,listo,,,,
+154,Básico 1,happy,adjetivo,feliz,,,,
+155,Básico 1,tired,adjetivo,cansado,,,,
+156,Básico 1,important,adjetivo,importante,,,,
+157,Básico 1,right,adjetivo,correcto,,,,
+158,Básico 1,wrong,adjetivo,incorrecto,,,,
+159,Básico 1,first,adjetivo,primero,,,,
+160,Básico 1,last,adjetivo,último,,,,
+161,Básico 1,next,adjetivo,siguiente / próximo,,,,
+162,Básico 1,great,adjetivo,excelente,,,,
+163,Básico 1,nice,adjetivo,agradable,,,,
+164,Básico 1,today,adverbio,hoy,,,,
+165,Básico 1,tomorrow,adverbio,mañana,,,,
+166,Básico 1,yesterday,adverbio,ayer,,,,
+167,Básico 1,always,adverbio,siempre,,,,
+168,Básico 1,never,adverbio,nunca,,,,
+169,Básico 1,sometimes,adverbio,a veces,,,,
+170,Básico 1,often,adverbio,a menudo,,,,
+171,Básico 1,now,adverbio,ahora,,,,
+172,Básico 1,later,adverbio,más tarde,,,,
+173,Básico 1,soon,adverbio,pronto,,,,
+174,Básico 1,here,adverbio,aquí,,,,
+175,Básico 1,there,adverbio,allí,,,,
+176,Básico 1,very,adverbio,muy,,,,
+177,Básico 1,also,adverbio,también,,,,
+178,Básico 1,again,adverbio,otra vez,,,,
+179,Básico 1,together,adverbio,juntos,,,,
+180,Básico 1,please,expresión,por favor,,,,
+181,Básico 1,thank you,expresión,gracias,,,,
+182,Básico 1,sorry,expresión,lo siento / perdón,,,,
+183,Básico 1,hello,expresión,hola,,,,
+184,Básico 1,goodbye,expresión,adiós,,,,
+185,Básico 1,yes,expresión,sí,,,,
+186,Básico 1,no,expresión,no,,,,
+187,Básico 1,good morning,expresión,buenos días,,,,
+188,Básico 1,welcome,expresión,bienvenido,,,,
+189,Básico 1,excuse me,expresión,disculpe,,,,
+190,Básico 1,tea,sustantivo,té,,,,
+191,Básico 1,window,sustantivo,ventana,,,,
+192,Básico 1,light,sustantivo,luz,,,,
+193,Básico 1,bag,sustantivo,bolso,,,,
+194,Básico 1,key,sustantivo,llave,,,,
+195,Básico 1,card,sustantivo,tarjeta,,,,
+196,Básico 1,notebook,sustantivo,cuaderno,,,,
+197,Básico 1,photo,sustantivo,foto,,,,
+198,Básico 1,clock,sustantivo,reloj,,,,
+199,Básico 1,color,sustantivo,color,,,,
+200,Básico 1,shop,sustantivo,tienda,,,,

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- 1. Registro (D-016, simulado) -->
+    <section class="vista vista-login" data-vista="login" hidden>
+      <div class="login-hero">
+        <div class="marca" aria-hidden="true">Ey</div>
+        <h1>English for you</h1>
+        <p class="sub">Inglés para tu trabajo, a tu ritmo y sin presión.</p>
+      </div>
+      <div class="login-acciones">
+        <button class="btn btn-google" id="btn-google">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.8 6C12.4 13.7 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.8-6C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.8-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.8 6C6.6 42.6 14.6 48 24 48z"/></svg>
+          Continuar con Google
+        </button>
+        <p class="nota">Demostración: no se conecta a ninguna cuenta.</p>
+      </div>
+    </section>
+
+    <!-- 2. Onboarding: nivel -->
+    <section class="vista" data-vista="nivel" hidden>
+      <p class="paso-onb">Paso 1 de 2</p>
+      <h1>¿En qué nivel de inglés estás?</h1>
+      <p class="sub">Así empezamos donde te sientes cómoda. Puedes cambiarlo después.</p>
+      <div class="opciones" id="opciones-nivel"></div>
+    </section>
+
+    <!-- 3. Onboarding: rol -->
+    <section class="vista" data-vista="rol" hidden>
+      <p class="paso-onb" id="paso-rol">Paso 2 de 2</p>
+      <h1>¿Cuál es tu rol en el trabajo?</h1>
+      <p class="sub">Tus frases se van a parecer a tu día a día.</p>
+      <div class="opciones" id="opciones-rol"></div>
+    </section>
+
+    <!-- 4. Preparando -->
+    <section class="vista vista-centro" data-vista="preparando" hidden>
+      <div class="loader" aria-hidden="true"></div>
+      <h1>Estamos preparando tu ruta</h1>
+      <p class="sub" id="preparando-texto"></p>
+    </section>
+
+    <!-- 5. Inicio (D-017) -->
+    <section class="vista" data-vista="inicio" hidden>
+      <header class="inicio-top">
+        <div>
+          <p class="saludo">Hola</p>
+          <button class="chip" id="chip-rol" aria-label="Cambiar rol"></button>
+        </div>
+        <button class="link" id="btn-reiniciar">Reiniciar demo</button>
+      </header>
+
+      <button class="continuar" id="btn-continuar">
+        <span class="continuar-eti">Continuar</span>
+        <span class="continuar-titulo" id="continuar-titulo"></span>
+        <span class="continuar-sub" id="continuar-sub"></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+
+      <h2 class="seccion">Tu ruta</h2>
+      <ol class="mapa" id="mapa"></ol>
+
+      <div class="cards">
+        <div class="card-mini">
+          <p class="card-num" id="aprendidas-num">0</p>
+          <p class="card-eti">palabras aprendidas</p>
+          <button class="btn secundario btn-sm" disabled>Practicarlas · pronto</button>
+        </div>
+        <div class="card-mini">
+          <p class="card-num" id="practicar-num">0</p>
+          <p class="card-eti">en tu mazo Para practicar</p>
+          <button class="btn secundario btn-sm" id="btn-ver-mazo">Ver mazo</button>
+        </div>
+      </div>
+      <div class="card-shadow">
+        <div>
+          <p class="card-titulo">Shadowing</p>
+          <p class="card-eti">Repite frases y conversaciones cortas de tu trabajo.</p>
+        </div>
+        <span class="pill">Pronto</span>
+      </div>
+    </section>
+
+    <!-- Mazo "Para practicar" (D-024) -->
+    <section class="vista" data-vista="mazo" hidden>
+      <header class="leccion-top">
+        <button class="link" id="btn-mazo-volver">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg> Inicio
+        </button>
+      </header>
+      <h1>Para practicar</h1>
+      <p class="sub" id="mazo-sub"></p>
+      <button class="btn primario btn-ancho" id="btn-practicar-mazo">Practicar mazo</button>
+      <ul class="mazo-lista" id="mazo-lista"></ul>
+    </section>
+
+    <!-- 6. Lección (D-018) -->
+    <section class="vista" data-vista="leccion" hidden>
+      <header class="leccion-top">
+        <button class="link" id="btn-volver">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg> Inicio
+        </button>
+        <p class="progreso" id="leccion-progreso"></p>
+      </header>
+
+      <article class="tarjeta" aria-live="polite">
+        <div class="palabra-bloque">
+          <div>
+            <h1 class="palabra" id="l-palabra"></h1>
+            <p class="traduccion" id="l-traduccion"></p>
+          </div>
+          <button class="icono-btn" id="btn-oir-palabra" aria-label="Escuchar la palabra">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+          </button>
+        </div>
+
+        <ol class="pasos" id="pasos"></ol>
+
+        <div class="paso-actual" id="paso-actual">
+          <p class="paso-eti" id="paso-eti"></p>
+          <p class="paso-ayuda" id="paso-ayuda"></p>
+          <p class="objetivo" id="objetivo" lang="en"></p>
+          <p class="objetivo-es" id="objetivo-es"></p>
+          <p class="objetivo-extra" id="objetivo-extra"></p>
+        </div>
+
+        <div class="acciones">
+          <button class="btn secundario" id="btn-escuchar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+            Escuchar
+          </button>
+          <button class="btn primario" id="btn-hablar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>
+            <span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span id="btn-hablar-texto">Repetir</span>
+          </button>
+        </div>
+
+        <div class="feedback" id="feedback" hidden>
+          <p class="feedback-titulo" id="feedback-titulo"></p>
+          <p class="feedback-oido" id="feedback-oido"></p>
+        </div>
+
+        <button class="link saltar" id="btn-saltar" hidden>Continuar por ahora</button>
+
+        <div class="fin" id="fin" hidden>
+          <p class="fin-titulo" id="fin-titulo"></p>
+          <p class="fin-sub" id="fin-sub">Ya cuenta en tus palabras aprendidas.</p>
+          <div class="fin-acciones">
+            <button class="btn secundario" id="btn-fin-inicio">Ir al inicio</button>
+            <button class="btn primario" id="btn-siguiente">Siguiente palabra</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <!-- Modal de error del micrófono (D-014) -->
+  <div class="modal-fondo" id="modal" hidden>
+    <div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-texto">
+      <div class="modal-icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>
+      </div>
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-texto"></p>
+      <div class="modal-solucion">
+        <p class="etiqueta">Cómo solucionarlo</p>
+        <ol id="modal-pasos"></ol>
+      </div>
+      <div class="modal-acciones">
+        <button class="btn secundario" id="modal-cerrar">Entendido</button>
+        <button class="btn primario" id="modal-reintentar">Intentar de nuevo</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="matcher.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
